@@ -2,6 +2,6 @@
 
 The files available on GitHub are for **testing purposes only**!
 
-To distribute the files alongside your own assets, you'll have to purchase the publishing files on Itch.io which also contains the rights to distribute the files.
+To distribute the files alongside your own assets, you'll have to purchase a license for it.
 
-Purchase link: SOON
+More information and purchase link: SOON
