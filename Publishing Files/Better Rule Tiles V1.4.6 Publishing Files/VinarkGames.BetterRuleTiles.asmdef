@@ -1,0 +1,18 @@
+{
+    "name": "VinarkGames.BetterRuleTiles",
+    "rootNamespace": "",
+    "references": [
+        "GUID:613783dc1674e844b87788ea74ede0f6",
+        "GUID:cbdf09464b6b87745be748a67e5a21a0",
+        "GUID:c6617bc2cd6da0a4986abd5476deb30d"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
